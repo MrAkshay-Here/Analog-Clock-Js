@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#Clock-Container {
+    margin: auto;
+    width: 50VW;
+    height: 50VW;
+    position: relative;
+    background-image: URL(Asset/clipart1743318.png);
+    background-size: 100%;
+}
+#Hhand, #Mhand, #Shand {
+    position: absolute;
+    left: 50%;
+    top: 30%;
+    transform-origin: bottom;
+    background-color: black;
+    border-radius: 20%;
+}
+#Hhand {
+    width: 2%;
+    height: 24%;
+    left: 49.7%;
+    top: 27%;
+    
+}
+#Mhand {
+    width: 2%;
+    height: 29%;
+    left: 49.75%;
+    top: 20%;
+    background: brown;
+}
+#Shand {
+    width: 1%;
+    height: 35%;
+    left: 49.8%;
+    top: 15%;
+    background: red;
+}
